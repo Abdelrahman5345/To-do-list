@@ -1,0 +1,95 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-style: border-box ;
+    font-family: sans-serif;
+}
+.container {
+    padding: 10px;
+    background: linear-gradient(135deg, blue, purple);
+    width: 100%;
+    min-height: 100vh;
+
+}
+.to-do-app {
+    background-color: white;
+    padding: 40px;
+    width: 30%;
+    margin: auto;
+    border-radius: 20px;
+    color: black;
+    
+}
+.to-do-app h2 {
+    display: flex;
+     margin-bottom:10px ;
+}
+.to-do-app img {
+    width: 40px;
+}
+.to-do-app .app {
+    justify-self: space-between;
+    background-color: #F0F0F0	;
+    border-radius: 20pc;
+    display: flex;
+    padding: 4px;
+    margin: 10px;
+}
+.to-do-app .app input {
+    border: none;
+    outline: none;
+    background:transparent;
+    padding-left: 20px;
+    flex: 1;
+    justify-self: space-between;
+    border-radius: 20px;
+}
+.to-do-app .app  button {
+    padding: 14px ;
+    border-radius: 30px;
+    border: none;
+    background-color: darkred;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before {
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border: 50%;
+    background: url(Iamges/unchecked-15.png);
+    background-size: cover;
+    background-position: center;
+    left: 8px;
+    top: 12px;
+}
+ul li.Checked {
+    text-decoration: line-through;
+}
+ul li.Checked::before {
+    background: url(Iamges/5610944.png);
+    background-size: cover;
+    background-position: center;
+}
+span {
+    width: 40px;
+    padding: 10px;
+    margin-left: 20px;
+    border-radius: 10px;
+    
+}
+ul li span:hover {
+    background-color: gray;
+}
